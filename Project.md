@@ -167,11 +167,14 @@ for now. Findings on SFOS 5.2:
 - Sites behind bot protection (Cloudflare "Just a moment", e.g. claude.ai) give no page: the name
   comes from the domain and icons from the standard paths.
 
-### Icon and credits (runner 0.2.1)
+### Icon and credits (runner 1.0.0~beta3)
 
-- Runner icon: app window (`logo/frame.svg`) with the Nuvola "browser" globe by David Vignoni
-  (LGPL 2.1, `logo/Nuvola_apps_browser.svg`). `logo/make-logo.sh` (ImageMagick) regenerates the
-  PNGs, which are kept so the RPM build doesn't need ImageMagick. The SVGs and the LGPL text are
-  installed in `/usr/share/harbour-wrapperrunner/icons/`.
-- About page (pull-down menu): version (filled in by the spec), licence, the Nuvola credit and the
-  software the runner is built on.
+- Runner icon: `logo/harbour-wrapperrunner.svg`, a flat browser window with a line globe on the
+  pink "leaf" Sailfish base shape (86 px grid, 0.3 px edge gap, corner radius 42.7 as in Jolla's
+  icon template). Redrawn after the forum's "Sailfish App Icon shapes" reminder asked for the base
+  shapes, flat gradients, no pseudo-3D gloss and less blue; replaces the earlier glossy Nuvola-based
+  icon, so there is no LGPL part any more. `logo/make-logo.sh` (Inkscape + ImageMagick) renders the
+  PNGs, which are kept in git. The SVG is installed in `/usr/share/harbour-wrapperrunner/icons/`.
+- Icons generated for sites are circles, one of the base shapes, filling the canvas.
+- About page (pull-down menu): version (filled in by the spec), licence, AI credit, privacy,
+  disclaimer and the software the runner is built on.

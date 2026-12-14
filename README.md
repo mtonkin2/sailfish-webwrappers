@@ -98,7 +98,8 @@ On a Linux PC with `rpmbuild`:
     ./build-runner.sh          # makes dist/harbour-wrapperrunner-<version>.noarch.rpm
 
 The app is QML and JavaScript only, so the RPM is noarch and needs no Sailfish SDK.
-`logo/make-logo.sh` regenerates the icon PNGs (needs ImageMagick 7). `Project.md` has the design
+`logo/make-logo.sh` regenerates the icon PNGs from `logo/harbour-wrapperrunner.svg` (needs Inkscape and
+ImageMagick 7). `Project.md` has the design
 notes, including how the launcher matches windows to icons.
 
 ## Privacy
@@ -119,14 +120,12 @@ is, without warranty of any kind.
   [Claude](https://www.anthropic.com/claude), Anthropic's AI assistant (vibe-coded);
   **Michael Tonkin** did the prompting, testing and decisions. Every source file says so in its
   header, and the logo PNGs in their metadata.
-- The globe in the icon is from the Nuvola icon theme by **David Vignoni**, LGPL 2.1
-  ([source](https://commons.wikimedia.org/wiki/File:Nuvola_apps_browser.svg); text in
-  `logo/LGPL-2.1.txt`).
+- The icon (`logo/harbour-wrapperrunner.svg`) uses one of the
+  [Sailfish OS app icon shapes](https://sailfishos.org/design/icons/).
 - Built on Sailfish OS & Silica, Sailfish WebView / Gecko, Qt 5, libsailfishapp, Sailjail &
   Firejail, and Python 3.
 
 ## Licence
 
 Public domain: [The Unlicense](LICENSE). Use, copy, change, sell or share it for any purpose,
-no conditions. Exception: the Nuvola globe in the icon (`logo/Nuvola_apps_browser.svg` and the
-logo PNGs made from it) is by David Vignoni under the LGPL 2.1 (`logo/LGPL-2.1.txt`).
+no conditions. That includes the icon.

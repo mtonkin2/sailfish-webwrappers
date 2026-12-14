@@ -4,12 +4,12 @@
 # Builds the runner: icons, then the noarch RPM in dist/. Run on a PC with python3 and rpmbuild.
 set -eu
 cd "$(dirname "$(readlink -f "$0")")"
-# Logo (made by logo/make-logo.sh), its source and the icon licence
+# Logo (made by logo/make-logo.sh) and its source
 for s in 86 108 128 172 256; do
     mkdir -p runner/icons/${s}x${s}
     cp logo/harbour-wrapperrunner-$s.png runner/icons/${s}x${s}/harbour-wrapperrunner.png
 done
-cp logo/Nuvola_apps_browser.svg logo/frame.svg logo/LGPL-2.1.txt runner/icons/
+cp logo/harbour-wrapperrunner.svg runner/icons/
 cp webwrapper-home.py runner/webwrapper-home.py
 cp LICENSE runner/LICENSE
 top=$(mktemp -d)

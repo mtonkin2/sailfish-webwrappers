@@ -1,0 +1,18 @@
+<!-- AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin. -->
+<!-- SPDX-License-Identifier: Unlicense -->
+<!-- Sailfish OS base shape (86 px grid, 0.3 px gap, half-size corner radius): leaf, pink. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="86" viewBox="0 0 86 86">
+ <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0.7" y1="85.3" x2="85.3" y2="0.7">
+  <stop offset="0" stop-color="#B0306A"/><stop offset="1" stop-color="#F2679F"/></linearGradient></defs>
+ <path d="M43.0,0.3 H84.277 A1.423,1.423 0 0 1 85.7,1.723 V43.0 A42.7,42.7 0 0 1 43.0,85.7 H1.723 A1.423,1.423 0 0 1 0.3,84.277 V43.0 A42.7,42.7 0 0 1 43.0,0.3 Z" fill="url(#g)"/>
+ <g id="glyph" transform="translate(43,43.6) scale(1.2) translate(-43,-43)">
+ <rect x="19" y="21" width="48" height="44" rx="5" fill="#FFF1F6"/>
+ <path d="M19,30 V26 a5,5 0 0 1 5,-5 h38 a5,5 0 0 1 5,5 v4 z" fill="#8E2457"/>
+ <circle cx="25.5" cy="25.6" r="1.7" fill="#FFF1F6"/><circle cx="31" cy="25.6" r="1.7" fill="#FFF1F6"/>
+ <g fill="none" stroke="#C93C7C" stroke-width="2.4" stroke-linecap="round">
+  <circle cx="43" cy="47.5" r="12"/>
+  <ellipse cx="43" cy="47.5" rx="5.2" ry="12"/>
+  <path d="M31,47.5 H55 M33.2,41 H52.8 M33.2,54 H52.8"/>
+ </g>
+ </g>
+</svg>

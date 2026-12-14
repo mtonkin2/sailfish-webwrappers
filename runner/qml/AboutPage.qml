@@ -87,10 +87,9 @@ Page {
 
             SectionHeader { text: qsTr("Icon") }
             AboutText {
-                text: qsTr("The globe in the app icon is from the Nuvola icon theme by "
-                           + "<b>David Vignoni</b>, used under the GNU LGPL 2.1 (%1). "
-                           + "Its source and the licence text are installed in %2.")
-                      .arg(link("https://commons.wikimedia.org/wiki/File:Nuvola_apps_browser.svg", "source"))
+                text: qsTr("The app icon uses one of the %1 and is public domain like the rest "
+                           + "of the app. Its source is installed in %2.")
+                      .arg(link("https://sailfishos.org/design/icons/", "Sailfish OS app icon shapes"))
                       .arg(iconDir)
             }
 
