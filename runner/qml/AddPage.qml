@@ -1,3 +1,5 @@
+// AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+// SPDX-License-Identifier: Unlicense
 import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "sitefetch.js" as Site

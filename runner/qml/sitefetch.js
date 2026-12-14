@@ -1,4 +1,6 @@
 .pragma library
+// AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+// SPDX-License-Identifier: Unlicense
 // Reads a site's name, theme colour and icon candidates for the "Add from URL" page.
 // Sources, best first: web app manifest (icons with sizes, "maskable" ones are made for cropping),
 // <link rel="apple-touch-icon"> (180 px tiles), <link rel="icon"> (any size, SVG), then the

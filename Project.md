@@ -1,3 +1,6 @@
+<!-- AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin. -->
+<!-- SPDX-License-Identifier: Unlicense -->
+
 # Sailfish Wrapper GUI Builder: Plan
 
 A Silica app ("Wrapper Builder") that turns a URL into a Sailfish web wrapper app, with icon, cover actions, and Sailjail permissions, installable and uninstallable without root.

@@ -1,4 +1,6 @@
 #!/bin/bash
+# AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+# SPDX-License-Identifier: Unlicense
 # webwrapper.sh - install, uninstall and list Sailfish OS web wrappers built by make-wrapper.js,
 # without rpm/rpm-build. Same file layout as the generated RPM spec, plus a manifest of every file
 # and directory it created, so uninstall removes exactly that and nothing else.

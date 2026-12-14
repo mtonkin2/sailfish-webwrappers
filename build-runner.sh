@@ -1,4 +1,6 @@
 #!/bin/sh
+# AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+# SPDX-License-Identifier: Unlicense
 # Builds the runner: icons, then the noarch RPM in dist/. Run on a PC with python3 and rpmbuild.
 set -eu
 cd "$(dirname "$(readlink -f "$0")")"

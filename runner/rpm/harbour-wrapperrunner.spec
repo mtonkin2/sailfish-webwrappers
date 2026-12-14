@@ -1,9 +1,11 @@
+# AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+# SPDX-License-Identifier: Unlicense
 Name:       harbour-wrapperrunner
-Version:    1.0.0~beta1
+Version:    1.0.0~beta2
 Release:    1
 Summary:    Shared runner for Sailfish OS web wrappers kept in the user's home
-# App: PolyForm Noncommercial; icon globe: Nuvola by David Vignoni (LGPL 2.1)
-License:    PolyForm-Noncommercial-1.0.0 AND LGPL-2.1-only
+# App: public domain (Unlicense); icon globe: Nuvola by David Vignoni (LGPL 2.1)
+License:    Unlicense AND LGPL-2.1-only
 BuildArch:  noarch
 Requires:   libsailfishapp-launcher
 Requires:   sailfishsilica-qt5
@@ -47,6 +49,10 @@ install -D -m 644 %{_sourcedir}/sailjail/%{name}.profile \
 %config %{_sysconfdir}/sailjail/permissions/%{name}.profile
 
 %changelog
+* Mon Dec 14 2026 webwrappers - 1.0.0~beta2-1
+- Now public domain (The Unlicense). Every file labelled AI-generated (Claude, prompting by
+  Michael Tonkin).
+
 * Mon Dec 14 2026 webwrappers - 1.0.0~beta1-1
 - First public beta. README and licence text included.
 

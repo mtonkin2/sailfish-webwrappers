@@ -1,3 +1,5 @@
+# AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+# SPDX-License-Identifier: Unlicense
 # build output (build-runner.sh)
 dist/
 runner/icons/

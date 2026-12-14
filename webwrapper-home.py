@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+# SPDX-License-Identifier: Unlicense
 """webwrapper-home - add, remove and list web wrappers for the shared runner (harbour-wrapperrunner).
 
 No root needed: everything goes into your home. Needs the runner installed once (by root).

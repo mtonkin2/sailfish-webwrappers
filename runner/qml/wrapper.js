@@ -1,4 +1,6 @@
 .pragma library
+// AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+// SPDX-License-Identifier: Unlicense
 // Turns a wrapper config.json (the make-wrapper.js schema) into the settings the runner applies.
 // Same defaults and checks as make-wrapper.js, so one JSON works with both.
 

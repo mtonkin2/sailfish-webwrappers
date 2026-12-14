@@ -1,4 +1,6 @@
 # -*- mode: sh -*-
+# AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+# SPDX-License-Identifier: Unlicense
 # Lets "Add from URL" create and remove the wrappers' launcher icons
 # (same rule sailfish-browser uses for "Add to app grid").
 mkdir ${HOME}/.local/share/applications

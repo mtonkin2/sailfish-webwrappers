@@ -1,3 +1,5 @@
+// AI-Generated: written by Claude (Anthropic); prompting by Michael Tonkin.
+// SPDX-License-Identifier: Unlicense
 import QtQuick 2.6
 import Sailfish.Silica 1.0
 
@@ -50,13 +52,13 @@ Page {
                            + "login store, all sharing one sandboxed runner.")
             }
             AboutText {
-                text: qsTr("Vibe-coded with %1, Anthropic's AI assistant.")
+                text: qsTr("AI-generated: vibe-coded with %1, Anthropic's AI assistant. "
+                           + "Prompting by <b>Michael Tonkin</b>.")
                       .arg(link("https://www.anthropic.com/claude", "Claude"))
             }
             AboutText {
-                text: qsTr("Licence: %1 (text in %2)")
-                      .arg(link("https://polyformproject.org/licenses/noncommercial/1.0.0",
-                                "PolyForm Noncommercial 1.0.0"))
+                text: qsTr("Public domain: %1 (text in %2). Free for any use.")
+                      .arg(link("https://unlicense.org", "The Unlicense"))
                       .arg("/usr/share/harbour-wrapperrunner/LICENSE")
             }
 
