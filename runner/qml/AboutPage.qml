@@ -62,6 +62,11 @@ Page {
                       .arg("/usr/share/harbour-wrapperrunner/LICENSE")
             }
 
+            AboutText {
+                text: qsTr("Source code, releases and bug reports: %1")
+                      .arg(link("https://github.com/mtonkin2/sailfish-webwrappers", "github.com/mtonkin2/sailfish-webwrappers"))
+            }
+
             SectionHeader { text: qsTr("Privacy") }
             AboutText {
                 text: qsTr("Web wrappers has no accounts, online storage, analytics or trackers: "

@@ -27,7 +27,8 @@ terminal.
 ## Install
 
 1. Settings → Untrusted software → turn on **Allow untrusted software**.
-2. Download `harbour-wrapperrunner-1.0.0~beta2-1.noarch.rpm` on the phone and tap it to install.
+2. On the phone, open the [latest release](https://github.com/mtonkin2/sailfish-webwrappers/releases) in the browser, download the
+   `.noarch.rpm` file and tap it to install.
    This also installs Python from Jolla's repository if it isn't there yet (about 50 MB).
 
 From a terminal: `devel-su pkcon install-local harbour-wrapperrunner-*.noarch.rpm`. Plain
@@ -42,6 +43,8 @@ are untested.
   Check the icon and name, then tap **Create**. The new app appears in the app grid.
 - To remove one, tap it in Web wrappers and choose **Remove**. Its logins stay on the phone; to
   delete them too use `webwrapper-home remove ID --purge`.
+
+Bug reports and ideas: [issues](https://github.com/mtonkin2/sailfish-webwrappers/issues).
 
 ## Known limitations
 

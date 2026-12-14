@@ -6,6 +6,7 @@ Release:    1
 Summary:    Shared runner for Sailfish OS web wrappers kept in the user's home
 # App: public domain (Unlicense); icon globe: Nuvola by David Vignoni (LGPL 2.1)
 License:    Unlicense AND LGPL-2.1-only
+URL:        https://github.com/mtonkin2/sailfish-webwrappers
 BuildArch:  noarch
 Requires:   libsailfishapp-launcher
 Requires:   sailfishsilica-qt5
@@ -52,6 +53,7 @@ install -D -m 644 %{_sourcedir}/sailjail/%{name}.profile \
 * Mon Dec 14 2026 webwrappers - 1.0.0~beta2-1
 - Now public domain (The Unlicense). Every file labelled AI-generated (Claude, prompting by
   Michael Tonkin).
+- Links to the GitHub repository (About, README, spec URL).
 
 * Mon Dec 14 2026 webwrappers - 1.0.0~beta1-1
 - First public beta. README and licence text included.
