@@ -1,0 +1,5 @@
+# build output (build-runner.sh)
+dist/
+runner/icons/
+runner/webwrapper-home.py
+__pycache__/

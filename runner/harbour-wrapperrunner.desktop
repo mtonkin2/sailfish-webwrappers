@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Web wrappers
+Icon=harbour-wrapperrunner
+Exec=sailfish-qml harbour-wrapperrunner %U
+
+[X-Sailjail]
+OrganizationName=harbour-wrapperrunner
+ApplicationName=harbour-wrapperrunner
+Permissions=Internet;WebView;Audio;Microphone;Pictures;Videos;Downloads
