@@ -14,6 +14,7 @@ Dialog {
     property var site: null
     property bool fetching: false
     property string note: ""
+    onNoteChanged: if (note) console.log("[add] note:", note)
     property int selected: -1            // index into composers (letter icon is last)
     property bool idTaken: false
     property bool userPicked: false
@@ -52,12 +53,20 @@ Dialog {
         Site.fetchSite(url, function (r) {
             fetching = false
             if (r.error) { note = r.error; return }
+            if (r.failed) {
+                note = qsTr("Could not fetch %1, I got no answer at all (no connection, or the address doesn't exist).").arg(r.url)
+                return
+            }
             site = r
             urlField.text = r.url
             titleField.text = r.title
             idField.text = r.id
             domainsField.text = r.domains.join(", ")
-            if (r.blocked) note = qsTr("The site didn't let the page be read (bot protection?): name and icons are guesses")
+            if (r.blocked)
+                note = qsTr("Could not fetch %1, I only got handed a %2 error.").arg(r.url).arg(r.status) + " "
+                     + ([403, 429, 503].indexOf(r.status) >= 0
+                        ? qsTr("Probably bot protection: the name and icons are guesses.")
+                        : qsTr("The name and icons are guesses."))
             for (var i = 0; i < r.icons.length; i++) iconModel.append({ src: r.icons[i].url, kind: r.icons[i].kind })
             pickTimer.restart()
         })

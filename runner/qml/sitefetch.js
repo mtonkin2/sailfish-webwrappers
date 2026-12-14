@@ -129,7 +129,8 @@ function parseHtml(base, html) {
 }
 
 // Calls done({ url, title, themeColor, backgroundColor, icons: [{url, size, kind, maskable}],
-//              domains: [...], id, blocked }) - never fails: missing data just stays empty.
+//              domains: [...], id, blocked, status }); missing data just stays empty.
+// Only when the site gives no answer at all: done({ failed: true, status: 0, url }).
 function fetchSite(input, done) {
     var url = normalizeUrl(input)
     if (!url) { done({ error: "Not a web address" }); return }
@@ -162,6 +163,9 @@ function fetchSite(input, done) {
     }
     pending++
     get(url, function (status, html, finalUrl) {
+        result.status = status
+        // No answer at all (offline, unknown host, TLS failure): nothing to guess from
+        if (status === 0) { done({ failed: true, status: 0, url: url }); return }
         if (status < 200 || status >= 400) result.blocked = true
         if (finalUrl !== url && host(finalUrl)) {          // redirected: start page and links from there
             url = finalUrl

@@ -5,3 +5,7 @@ mkdir ${HOME}/.local/share/applications
 read-write ${HOME}/.local/share/applications
 # Stop Base.permission from making the dir read-only
 ignore read-only ${HOME}/.local/share/applications
+
+# Folder for the wrappers: QML can write files but not create folders, and on a
+# fresh install nothing else has made it yet
+mkdir ${HOME}/.local/share/harbour-wrapperrunner/wrappers
