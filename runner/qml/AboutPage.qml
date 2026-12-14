@@ -50,8 +50,30 @@ Page {
                            + "login store, all sharing one sandboxed runner.")
             }
             AboutText {
-                text: qsTr("Licence: %1").arg(link("https://polyformproject.org/licenses/noncommercial/1.0.0/",
+                text: qsTr("Vibe-coded with %1, Anthropic's AI assistant.")
+                      .arg(link("https://www.anthropic.com/claude", "Claude"))
+            }
+            AboutText {
+                text: qsTr("Licence: %1").arg(link("https://polyformproject.org/licenses/noncommercial/1.0.0",
                                                    "PolyForm Noncommercial 1.0.0"))
+            }
+
+            SectionHeader { text: qsTr("Privacy") }
+            AboutText {
+                text: qsTr("Web wrappers has no accounts, online storage, analytics or trackers: "
+                           + "everything it keeps stays on your phone. It only connects to the "
+                           + "sites you add, to fetch their name and icon and to show them.")
+            }
+            AboutText {
+                text: qsTr("The sites you add are ordinary websites. They may store data online, "
+                           + "set cookies and use trackers of their own, just as in a browser.")
+            }
+
+            SectionHeader { text: qsTr("Disclaimer") }
+            AboutText {
+                text: qsTr("The sites you add are not part of this app, and we are not responsible "
+                           + "for their content or behaviour. Site names and icons belong to their "
+                           + "owners. Web wrappers is provided as is, without warranty of any kind.")
             }
 
             SectionHeader { text: qsTr("Icon") }

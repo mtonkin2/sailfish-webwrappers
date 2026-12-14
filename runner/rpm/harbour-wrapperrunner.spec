@@ -1,5 +1,5 @@
 Name:       harbour-wrapperrunner
-Version:    0.2.4
+Version:    0.2.5
 Release:    1
 Summary:    Shared runner for Sailfish OS web wrappers kept in the user's home
 # App: PolyForm Noncommercial; icon globe: Nuvola by David Vignoni (LGPL 2.1)
@@ -46,6 +46,9 @@ install -D -m 644 %{_sourcedir}/sailjail/%{name}.profile \
 %config %{_sysconfdir}/sailjail/permissions/%{name}.profile
 
 %changelog
+* Mon Dec 14 2026 webwrappers - 0.2.5-1
+- About: made with Claude, privacy note, disclaimer; fixed the licence link.
+
 * Mon Dec 14 2026 webwrappers - 0.2.4-1
 - Add from URL: clearer message when a site gives no answer at all.
 
