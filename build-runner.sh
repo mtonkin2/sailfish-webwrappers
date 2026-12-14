@@ -9,9 +9,10 @@ for s in 86 108 128 172 256; do
 done
 cp logo/Nuvola_apps_browser.svg logo/frame.svg logo/LGPL-2.1.txt runner/icons/
 cp webwrapper-home.py runner/webwrapper-home.py
+cp LICENSE runner/LICENSE
 top=$(mktemp -d)
 rpmbuild -bb --quiet --define "_topdir $top" --define "_sourcedir $PWD/runner" runner/rpm/harbour-wrapperrunner.spec
 mkdir -p dist
 cp "$top"/RPMS/noarch/*.rpm dist/
-rm -rf "$top" runner/webwrapper-home.py runner/icons
+rm -rf "$top" runner/webwrapper-home.py runner/LICENSE runner/icons
 ls dist/

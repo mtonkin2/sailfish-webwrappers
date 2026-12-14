@@ -41,7 +41,7 @@ Page {
 
             Label {
                 anchors.horizontalCenter: parent.horizontalCenter
-                text: qsTr("Version %1").arg(page.version)
+                text: qsTr("Version %1").arg(page.version.replace("~", " "))
                 color: Theme.secondaryHighlightColor
             }
 
@@ -54,8 +54,10 @@ Page {
                       .arg(link("https://www.anthropic.com/claude", "Claude"))
             }
             AboutText {
-                text: qsTr("Licence: %1").arg(link("https://polyformproject.org/licenses/noncommercial/1.0.0",
-                                                   "PolyForm Noncommercial 1.0.0"))
+                text: qsTr("Licence: %1 (text in %2)")
+                      .arg(link("https://polyformproject.org/licenses/noncommercial/1.0.0",
+                                "PolyForm Noncommercial 1.0.0"))
+                      .arg("/usr/share/harbour-wrapperrunner/LICENSE")
             }
 
             SectionHeader { text: qsTr("Privacy") }

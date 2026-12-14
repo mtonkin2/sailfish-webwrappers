@@ -3,3 +3,4 @@ dist/
 runner/icons/
 runner/webwrapper-home.py
 __pycache__/
+runner/LICENSE

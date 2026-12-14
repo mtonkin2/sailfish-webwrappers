@@ -1,5 +1,5 @@
 Name:       harbour-wrapperrunner
-Version:    0.2.5
+Version:    1.0.0~beta1
 Release:    1
 Summary:    Shared runner for Sailfish OS web wrappers kept in the user's home
 # App: PolyForm Noncommercial; icon globe: Nuvola by David Vignoni (LGPL 2.1)
@@ -33,6 +33,7 @@ for s in 86 108 128 172; do
     install -D -m 644 %{_sourcedir}/icons/${s}x${s}/%{name}.png \
         %{buildroot}%{_datadir}/icons/hicolor/${s}x${s}/apps/%{name}.png
 done
+install -m 644 %{_sourcedir}/LICENSE %{buildroot}%{_datadir}/%{name}/LICENSE
 install -D -m 755 %{_sourcedir}/webwrapper-home.py %{buildroot}%{_bindir}/webwrapper-home
 install -D -m 644 %{_sourcedir}/sailjail/%{name}.profile \
     %{buildroot}%{_sysconfdir}/sailjail/permissions/%{name}.profile
@@ -46,6 +47,9 @@ install -D -m 644 %{_sourcedir}/sailjail/%{name}.profile \
 %config %{_sysconfdir}/sailjail/permissions/%{name}.profile
 
 %changelog
+* Mon Dec 14 2026 webwrappers - 1.0.0~beta1-1
+- First public beta. README and licence text included.
+
 * Mon Dec 14 2026 webwrappers - 0.2.5-1
 - About: made with Claude, privacy note, disclaimer; fixed the licence link.
 
