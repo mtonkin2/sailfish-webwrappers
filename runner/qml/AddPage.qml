@@ -54,7 +54,7 @@ Dialog {
             fetching = false
             if (r.error) { note = r.error; return }
             if (r.failed) {
-                note = qsTr("Could not fetch %1, I got no answer at all (no connection, or the address doesn't exist).").arg(r.url)
+                note = qsTr("Could not reach %1, or it is restricted by bot protection. Please check the address.").arg(r.url)
                 return
             }
             site = r
