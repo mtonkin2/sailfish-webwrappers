@@ -59,7 +59,7 @@ WebViewPage {
             console.log("[wrapper] external, opening in the browser:", s)
             Qt.openUrlExternally(u)
             if (webView.canGoBack) webView.goBack()
-            else webView.load(appWindow.homeUrl)
+            else webView.load(appWindow.homeUrl, false)
         } else if (webView.canGoBack && page.externalRepeats <= 2) {
             console.log("[wrapper] redirected out again, going back past it:", s)
             page.skipBack = true
@@ -68,7 +68,7 @@ WebViewPage {
             console.log("[wrapper] redirect loop to", s, "- if it is the start page, add its domain to domains")
         }
     }
-    function goHome() { webView.load(appWindow.homeUrl) }
+    function goHome() { webView.load(appWindow.homeUrl, false) }
     function reload() { webView.reload() }
     function matchesHomeAfter(u) {
         for (var i = 0; i < cfg.homeAfter.length; i++) if (cfg.homeAfter[i].test(String(u))) return true
